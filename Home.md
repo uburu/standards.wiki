@@ -1,1 +1,1 @@
-Welcome to the standarts wiki!
+[Стандарт 1.0](https://github.com/uburu/standarts/wiki/Стандарт-1.0)
